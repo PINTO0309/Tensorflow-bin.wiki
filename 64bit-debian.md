@@ -47,3 +47,19 @@ Preconfigured Bazel build configs to DISABLE default on features:
 	--config=nonccl      	# Disable NVIDIA NCCL support.
 Configuration finished
 ```
+```bash
+$ sudo bazel --host_jvm_args=-Xmx512m build \
+--config=opt \
+--config=noaws \
+--config=nogcp \
+--config=nohdfs \
+--config=noignite \
+--config=nokafka \
+--config=nonccl \
+--local_resources=1024.0,0.5,0.5 \
+--copt=-ftree-vectorize \
+--copt=-funsafe-math-optimizations \
+--copt=-ftree-loop-vectorize \
+--copt=-fomit-frame-pointer \
+//tensorflow/tools/pip_package:build_pip_package
+```
