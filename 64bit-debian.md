@@ -1,16 +1,10 @@
 ```bash
 $ sudo nano /etc/dphys-swapfile
-CONF_SWAPFILE=2048
-CONF_MAXSWAP=2048
+CONF_SWAPFILE=8192
+CONF_MAXSWAP=8192
 
 $ sudo systemctl stop dphys-swapfile
 $ sudo systemctl start dphys-swapfile
-
-$ wget https://github.com/PINTO0309/Tensorflow-bin/raw/master/zram.sh
-$ chmod 755 zram.sh
-$ sudo mv zram.sh /etc/init.d/
-$ sudo update-rc.d zram.sh defaults
-$ sudo reboot
 
 $ sudo apt-get install -y libhdf5-dev libc-ares-dev libeigen3-dev
 $ sudo pip3 install keras_applications==1.0.7 --no-deps
@@ -29,6 +23,44 @@ $ cd ~
 $ git clone -b v1.14.0 https://github.com/tensorflow/tensorflow.git
 $ cd tensorflow
 $ git checkout -b v1.14.0
+```
+- tensorflow/lite/python/interpreter.py
+```bash
+# Add the following two lines to the last line
+  def set_num_threads(self, i):
+    return self._interpreter.SetNumThreads(i)
+```
+- tensorflow/lite/python/interpreter_wrapper/interpreter_wrapper.cc
+```bash
+// Corrected the vicinity of the last line as follows
+PyObject* InterpreterWrapper::ResetVariableTensors() {
+  TFLITE_PY_ENSURE_VALID_INTERPRETER();
+  TFLITE_PY_CHECK(interpreter_->ResetVariableTensors());
+  Py_RETURN_NONE;
+}
+
+PyObject* InterpreterWrapper::SetNumThreads(int i) {
+  interpreter_->SetNumThreads(i);
+  Py_RETURN_NONE;
+}
+
+}  // namespace interpreter_wrapper
+}  // namespace tflite
+```
+- tensorflow/lite/python/interpreter_wrapper/interpreter_wrapper.h
+```bash
+  // should be the interpreter object providing the memory.
+  PyObject* tensor(PyObject* base_object, int i);
+
+  PyObject* SetNumThreads(int i);
+
+ private:
+  // Helper function to construct an `InterpreterWrapper` object.
+  // It only returns InterpreterWrapper if it can construct an `Interpreter`.
+```
+- tensorflow/lite/tools/make/Makefile
+```bash
+BUILD_WITH_NNAPI=false
 ```
 ```bash
 Please specify the location of python. [Default is /usr/bin/python]: /usr/local/bin/python3
