@@ -1,4 +1,36 @@
 ```bash
+$ sudo nano /etc/dphys-swapfile
+CONF_SWAPFILE=2048
+CONF_MAXSWAP=2048
+
+$ sudo systemctl stop dphys-swapfile
+$ sudo systemctl start dphys-swapfile
+
+$ wget https://github.com/PINTO0309/Tensorflow-bin/raw/master/zram.sh
+$ chmod 755 zram.sh
+$ sudo mv zram.sh /etc/init.d/
+$ sudo update-rc.d zram.sh defaults
+$ sudo reboot
+
+$ sudo apt-get install -y libhdf5-dev libc-ares-dev libeigen3-dev
+$ sudo pip3 install keras_applications==1.0.7 --no-deps
+$ sudo pip3 install keras_preprocessing==1.0.9 --no-deps
+$ sudo pip3 install h5py==2.9.0
+$ sudo apt-get install -y openmpi-bin libopenmpi-dev
+$ sudo -H pip3 install -U --user six numpy wheel mock
+$ sudo apt update;sudo apt upgrade
+
+$ cd ~
+$ git clone https://github.com/PINTO0309/Bazel_bin.git
+$ cd Bazel_bin
+$ ./0.24.1/Ubuntu1604_aarch64/install.sh
+
+$ cd ~
+$ git clone -b v1.14.0 https://github.com/tensorflow/tensorflow.git
+$ cd tensorflow
+$ git checkout -b v1.14.0
+```
+```bash
 Please specify the location of python. [Default is /usr/bin/python]: /usr/local/bin/python3
 
 
