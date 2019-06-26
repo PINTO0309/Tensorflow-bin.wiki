@@ -166,6 +166,7 @@ $ sudo bazel --host_jvm_args=-Xmx512m build \
 --copt=-ftree-vectorize \
 --copt=-funsafe-math-optimizations \
 --copt=-ftree-loop-vectorize \
+--copt=-flax-vector-conversions \
 --copt=-fomit-frame-pointer \
 //tensorflow/tools/pip_package:build_pip_package
 ```
