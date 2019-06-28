@@ -105,6 +105,7 @@ ifeq ($(TARGET),aarch64)
 endif
 ```
 ```bash
+$ ./configure
 Please specify the location of python. [Default is /usr/bin/python]: /usr/local/bin/python3
 
 
