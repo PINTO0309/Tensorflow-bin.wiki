@@ -62,6 +62,48 @@ PyObject* InterpreterWrapper::SetNumThreads(int i) {
 ```bash
 BUILD_WITH_NNAPI=false
 ```
+- tensorflow/lite/tools/make/targets/aarch64_makefile.inc
+**https://stackoverflow.com/questions/56055359/tensorflow-lite-arm64-error-cannot-convert-const-int8x8-t**
+```bash
+# Settings for generic aarch64 boards such as Odroid C2 or Pine64.
+ifeq ($(TARGET),aarch64)
+  # The aarch64 architecture covers all 64-bit ARM chips. This arch mandates
+  # NEON, so FPU flags are not needed below.
+  TARGET_ARCH := armv8-a
+  TARGET_TOOLCHAIN_PREFIX := aarch64-linux-gnu-
+
+  CXXFLAGS += \
+    -march=armv8-a \
+    -funsafe-math-optimizations \
+    -ftree-vectorize \
+    -flax-vector-conversions \
+    -fomit-frame-pointer \
+    -fPIC
+
+  CFLAGS += \
+    -march=armv8-a \
+    -funsafe-math-optimizations \
+    -ftree-vectorize \
+    -flax-vector-conversions \
+    -fomit-frame-pointer \
+    -fPIC
+
+  LDFLAGS := \
+    -Wl,--no-export-dynamic \
+    -Wl,--exclude-libs,ALL \
+    -Wl,--gc-sections \
+    -Wl,--as-needed
+
+       
+  LIBS := \
+    -lstdc++ \
+    -lpthread \
+    -lm \
+    -ldl \
+    -lrt
+
+endif
+```
 ```bash
 Please specify the location of python. [Default is /usr/bin/python]: /usr/local/bin/python3
 
@@ -110,48 +152,6 @@ Preconfigured Bazel build configs to DISABLE default on features:
 	--config=nokafka     	# Disable Apache Kafka support.
 	--config=nonccl      	# Disable NVIDIA NCCL support.
 Configuration finished
-```
-- tensorflow/lite/tools/make/targets/aarch64_makefile.inc
-**https://stackoverflow.com/questions/56055359/tensorflow-lite-arm64-error-cannot-convert-const-int8x8-t**
-```bash
-# Settings for generic aarch64 boards such as Odroid C2 or Pine64.
-ifeq ($(TARGET),aarch64)
-  # The aarch64 architecture covers all 64-bit ARM chips. This arch mandates
-  # NEON, so FPU flags are not needed below.
-  TARGET_ARCH := armv8-a
-  TARGET_TOOLCHAIN_PREFIX := aarch64-linux-gnu-
-
-  CXXFLAGS += \
-    -march=armv8-a \
-    -funsafe-math-optimizations \
-    -ftree-vectorize \
-    -flax-vector-conversions \
-    -fomit-frame-pointer \
-    -fPIC
-
-  CFLAGS += \
-    -march=armv8-a \
-    -funsafe-math-optimizations \
-    -ftree-vectorize \
-    -flax-vector-conversions \
-    -fomit-frame-pointer \
-    -fPIC
-
-  LDFLAGS := \
-    -Wl,--no-export-dynamic \
-    -Wl,--exclude-libs,ALL \
-    -Wl,--gc-sections \
-    -Wl,--as-needed
-
-       
-  LIBS := \
-    -lstdc++ \
-    -lpthread \
-    -lm \
-    -ldl \
-    -lrt
-
-endif
 ```
 ```bash
 $ sudo bazel --host_jvm_args=-Xmx512m build \
