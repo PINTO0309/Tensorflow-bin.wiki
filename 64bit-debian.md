@@ -171,7 +171,7 @@ $ sudo bazel --host_jvm_args=-Xmx512m build \
 //tensorflow/tools/pip_package:build_pip_package
 ```
 ```bash
-sudo bazel --host_jvm_args=-Xmx512m build \
+sudo bazel build \
 --config=opt \
 --config=noaws \
 --config=nogcp \
