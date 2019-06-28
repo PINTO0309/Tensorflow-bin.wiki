@@ -170,3 +170,20 @@ $ sudo bazel --host_jvm_args=-Xmx512m build \
 --copt=-fomit-frame-pointer \
 //tensorflow/tools/pip_package:build_pip_package
 ```
+```bash
+sudo bazel --host_jvm_args=-Xmx512m build \
+--config=opt \
+--config=noaws \
+--config=nogcp \
+--config=nohdfs \
+--config=noignite \
+--config=nokafka \
+--config=nonccl \
+--local_resources=6144.0,1.0,1.0 \
+--copt=-ftree-vectorize \
+--copt=-funsafe-math-optimizations \
+--copt=-ftree-loop-vectorize \
+--copt=-flax-vector-conversions \
+--copt=-fomit-frame-pointer \
+//tensorflow/tools/pip_package:build_pip_package
+```
