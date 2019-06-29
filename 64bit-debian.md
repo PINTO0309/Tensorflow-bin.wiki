@@ -11,7 +11,7 @@ libhdf5-dev libc-ares-dev libeigen3-dev \
 libatlas3-base net-tools
 $ sudo pip3 install keras_applications==1.0.7 --no-deps
 $ sudo pip3 install keras_preprocessing==1.0.9 --no-deps
-$ sudo pip3 install h5py==2.9.0 absl-py astor gast grpcio wrapt wheel setuptools
+$ sudo pip3 install h5py==2.9.0 absl-py astor gast grpcio wrapt setuptools
 $ sudo apt-get install -y openmpi-bin libopenmpi-dev
 $ sudo -H pip3 install -U --user six numpy wheel mock
 $ sudo apt update;sudo apt upgrade
