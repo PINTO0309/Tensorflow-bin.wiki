@@ -62,7 +62,7 @@ PyObject* InterpreterWrapper::SetNumThreads(int i) {
 ```bash
 BUILD_WITH_NNAPI=false
 ```
-- tensorflow/lite/tools/make/targets/aarch64_makefile.inc
+- tensorflow/lite/tools/make/targets/aarch64_makefile.inc  
 **https://stackoverflow.com/questions/56055359/tensorflow-lite-arm64-error-cannot-convert-const-int8x8-t**
 ```bash
 # Settings for generic aarch64 boards such as Odroid C2 or Pine64.
@@ -104,7 +104,7 @@ ifeq ($(TARGET),aarch64)
 
 endif
 ```
-- tensorflow/lite/build_def.bzl
+- tensorflow/lite/build_def.bzl  
 **https://github.com/tensorflow/tensorflow/issues/26731**
 ```bash
             "/DTF_COMPILE_LIBRARY",
