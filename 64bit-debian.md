@@ -105,7 +105,8 @@ ifeq ($(TARGET),aarch64)
 endif
 ```
 - tensorflow/lite/build_def.bzl  
-**https://github.com/tensorflow/tensorflow/issues/26731**
+**https://github.com/tensorflow/tensorflow/issues/26731**  
+**https://github.com/tensorflow/tensorflow/pull/29515/files**
 ```bash
             "/DTF_COMPILE_LIBRARY",
             "/wd4018",  # -Wno-sign-compare
