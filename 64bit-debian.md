@@ -104,6 +104,19 @@ ifeq ($(TARGET),aarch64)
 
 endif
 ```
+- tensorflow/lite/build_def.bzl
+```bash
+            "/DTF_COMPILE_LIBRARY",
+            "/wd4018",  # -Wno-sign-compare
+        ],
++       str(Label("//tensorflow:linux_aarch64")): [
++           "-flax-vector-conversions",
++           "-fomit-frame-pointer",
++       ],
+        "//conditions:default": [
+            "-Wno-sign-compare",
+        ],
+```
 ```bash
 $ ./configure
 Please specify the location of python. [Default is /usr/bin/python]: /usr/local/bin/python3
