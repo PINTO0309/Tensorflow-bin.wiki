@@ -9,7 +9,7 @@ $ sudo systemctl start dphys-swapfile
 $ sudo apt-get install -y \
 libhdf5-dev libc-ares-dev libeigen3-dev \
 libatlas3-base net-tools build-essential \
-openjdk-8-jdk python zip unzip
+openjdk-8-jdk python zip unzip java-package
 $ sudo pip3 install keras_applications==1.0.7 --no-deps
 $ sudo pip3 install keras_preprocessing==1.0.9 --no-deps
 $ sudo pip3 install h5py==2.9.0 absl-py astor gast grpcio wrapt setuptools
