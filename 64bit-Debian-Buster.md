@@ -3,11 +3,21 @@ https://www.qemu.org/download/#source
 
 host
 ```bash
+### system
 $ wget https://download.qemu.org/qemu-4.0.0.tar.xz
 $ tar xvJf qemu-4.0.0.tar.xz
 $ cd qemu-4.0.0
 $ ./configure
-$ make
+$ make -j8
+$ sudo make install
+
+### static
+$ ./configure \
+    --prefix=$(cd ..; pwd)/qemu-user-static \
+    --static \
+    --disable-system \
+    --enable-linux-user
+$ make -j8
 $ sudo make install
 ```
 chroot
