@@ -1,3 +1,14 @@
+https://www.qemu.org/download/#source 
+
+```bash
+$ wget https://download.qemu.org/qemu-4.0.0.tar.xz
+$ tar xvJf qemu-4.0.0.tar.xz
+$ cd qemu-4.0.0
+$ ./configure
+$ make
+$ sudo make install
+```
+
 ```bash
 $ sudo nano /etc/dphys-swapfile
 CONF_SWAPFILE=8192
