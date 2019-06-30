@@ -6,9 +6,9 @@ host
 ```bash
 $ sudo apt-get remove qemu qemu-user-static --purge
 
-$ wget https://download.qemu.org/qemu-4.0.0.tar.xz
-$ tar xvJf qemu-4.0.0.tar.xz
-$ cd qemu-4.0.0
+$ wget https://download.qemu.org/qemu-3.0.1.tar.xz
+$ tar xvJf qemu-3.0.1.tar.xz
+$ cd qemu-3.0.1
 
 ### static
 $ ./configure \
@@ -21,8 +21,7 @@ $ sudo make install
 
 $ cd ../qemu-user-static/bin
 $ for i in *; do sudo cp $i $i-static; done
-```
-chroot
+```chroot
 ```bash
 $ sudo apt-get install -y \
 libhdf5-dev libc-ares-dev libeigen3-dev \
