@@ -14,6 +14,7 @@ $ sudo pip3 install keras_applications==1.0.7 --no-deps
 $ sudo pip3 install keras_preprocessing==1.0.9 --no-deps
 $ sudo pip3 install h5py==2.9.0 absl-py astor gast grpcio wrapt setuptools
 $ sudo apt-get install -y openmpi-bin libopenmpi-dev
+$ sudo aptitude install gdebi
 $ sudo -H pip3 install -U --user six numpy wheel mock
 $ sudo apt update;sudo apt upgrade
 
