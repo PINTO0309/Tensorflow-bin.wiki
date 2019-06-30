@@ -240,3 +240,16 @@ sudo bazel build \
 --copt=-fomit-frame-pointer \
 //tensorflow/tools/pip_package:build_pip_package
 ```
+
+```
+ERROR: /bazel/src/BUILD:113:1: PythonZipper src/create_embedded_tools.zip failed (Exit 255): zipper failed: error executing command 
+  (cd /tmp/bazel_0YMAMLuI/out/execroot/io_bazel && \
+  exec env - \
+    PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
+  bazel-out/host/bin/external/bazel_tools/third_party/ijar/zipper cC bazel-out/host/bin/src/create_embedded_tools.zip @bazel-out/host/bin/src/create_embedded_tools.zip-0.params)
+Execution platform: @bazel_tools//platforms:host_platform
+Target //src:bazel_nojdk failed to build
+INFO: Elapsed time: 3779.656s, Critical Path: 967.79s
+INFO: 1152 processes: 1129 local, 23 worker.
+FAILED: Build did NOT complete successfully
+```
