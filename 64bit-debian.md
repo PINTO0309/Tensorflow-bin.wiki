@@ -41,7 +41,7 @@ $ sudo apt-get install -y openmpi-bin libopenmpi-dev
 ###libxpm4 dbus-user-session
 
 $ sudo -H pip3 install -U --user six wheel mock
-$ sudo apt update;sudo apt upgrade
+###$ sudo apt update;sudo apt upgrade
 
 $ cd ~
 $ git clone https://github.com/PINTO0309/Bazel_bin.git
