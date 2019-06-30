@@ -14,7 +14,7 @@ $ sudo pip3 install keras_applications==1.0.7 --no-deps
 $ sudo pip3 install keras_preprocessing==1.0.9 --no-deps
 $ sudo pip3 install h5py==2.9.0 absl-py astor gast grpcio wrapt setuptools
 $ sudo apt-get install -y openmpi-bin libopenmpi-dev
-$ apt-get install \
+$ sudo apt-get install \
 libc6 libx11-6 zlib1g libxt-dev ca-certificates-java \
 openjdk-11-jre-headless libnss3 libxt6 libx11-dev x11proto-core-dev libsm-dev \
 libnspr4 libsm6 libice-dev libxau-dev libxdmcp-dev x11proto-input-dev \
