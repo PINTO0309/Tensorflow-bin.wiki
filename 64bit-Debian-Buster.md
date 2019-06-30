@@ -26,7 +26,9 @@ $ sudo make install
 
 $ cd ../qemu-user-static/bin
 $ for i in *; do sudo cp $i $i-static; done
-```chroot
+```
+
+chroot
 ```bash
 $ sudo apt-get install -y \
 libhdf5-dev libc-ares-dev libeigen3-dev \
