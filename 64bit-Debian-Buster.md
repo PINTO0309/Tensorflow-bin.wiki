@@ -1,5 +1,6 @@
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=923289  
 https://www.qemu.org/download/#source  
+http://logan.tw/posts/2018/02/18/build-qemu-user-static-from-source-code/  
 
 host
 ```bash
