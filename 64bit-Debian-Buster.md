@@ -3,6 +3,7 @@ https://www.qemu.org/download/#source
 http://logan.tw/posts/2018/02/18/build-qemu-user-static-from-source-code/  
 
 https://debian.pkgs.org/10/debian-main-amd64/qemu-user-static_3.1+dfsg-8~deb10u1_amd64.deb.html
+https://ubuntu.pkgs.org/19.04/ubuntu-updates-universe-amd64/qemu-user-static_3.1+dfsg-2ubuntu3.1_amd64.deb.html
 
 host
 ```bash
