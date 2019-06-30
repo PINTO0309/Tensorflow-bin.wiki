@@ -10,12 +10,6 @@ $ wget https://download.qemu.org/qemu-4.0.0.tar.xz
 $ tar xvJf qemu-4.0.0.tar.xz
 $ cd qemu-4.0.0
 
-### system
-###$ ./configure
-###$ make -j8
-###$ sudo make install
-###$ make clean
-
 ### static
 $ ./configure \
     --prefix=$(cd ..; pwd)/qemu-user-static \
@@ -26,7 +20,7 @@ $ make -j8
 $ sudo make install
 
 $ cd ../qemu-user-static/bin
-$ for i in *; do cp $i $i-static; done
+$ for i in *; do sudo cp $i $i-static; done
 ```
 chroot
 ```bash
