@@ -7,27 +7,6 @@ https://ubuntu.pkgs.org/19.04/ubuntu-updates-universe-amd64/qemu-user-static_3.1
 
 https://github.com/tianon/docker-brew-ubuntu-core/tree/3c462555392cb188830b7c91e29311b5fad90cfe  
 
-###host
-###```bash
-###$ sudo apt-get remove qemu qemu-user-static --purge
-###
-###$ wget https://download.qemu.org/qemu-4.0.0.tar.xz
-###$ tar xvJf qemu-4.0.0.tar.xz
-###$ cd qemu-4.0.0
-###
-###### static
-###$ ./configure \
-###    --prefix=$(cd ..; pwd)/qemu-user-static \
-###    --static \
-###    --disable-system \
-###    --enable-linux-user
-###$ make -j8
-###$ sudo make install
-###
-###$ cd ../qemu-user-static/bin
-###$ for i in *; do sudo cp $i $i-static; done
-###```
-
 chroot
 ```bash
 $ sudo apt-get install -y \
