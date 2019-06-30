@@ -40,7 +40,7 @@ $ sudo apt-get install -y openmpi-bin libopenmpi-dev
 ###glib-networking-services glib-networking-common gsettings-desktop-schemas \
 ###libxpm4 dbus-user-session
 
-$ sudo -H pip3 install -U --user six numpy wheel mock
+$ sudo -H pip3 install -U --user six wheel mock
 $ sudo apt update;sudo apt upgrade
 
 $ cd ~
