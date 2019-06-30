@@ -14,7 +14,22 @@ $ sudo pip3 install keras_applications==1.0.7 --no-deps
 $ sudo pip3 install keras_preprocessing==1.0.9 --no-deps
 $ sudo pip3 install h5py==2.9.0 absl-py astor gast grpcio wrapt setuptools
 $ sudo apt-get install -y openmpi-bin libopenmpi-dev
-$ sudo aptitude install gdebi
+$ apt-get install \
+libc6 libx11-6 zlib1g libxt-dev ca-certificates-java \
+openjdk-11-jre-headless libnss3 libxt6 libx11-dev x11proto-core-dev libsm-dev \
+libnspr4 libsm6 libice-dev libxau-dev libxdmcp-dev x11proto-input-dev \
+x11proto-kb-dev xtrans-dev libxcb1-dev libice6 libsm6 java-common \
+liblcms2-2 libatk-wrapper-java-jni libgif7 libpulse0 x11proto-dev \
+libatk-bridge2.0-0 libatspi2.0-0 libcairo-gobject2 libgtk-3-0 libatk-wrapper-java \
+libasyncns0 libsndfile1 libpthread-stubs0-dev xorg-sgml-doctools \
+x11-utils libcolord2 libepoxy0 libjson-glib-1.0-0 librest-0.7-0 \
+libsoup2.4-1 libwayland-client0 libwayland-cursor0 libwayland-egl1 \
+libxkbcommon0 libgtk-3-common libflac8 libogg0 libvorbis0a libvorbisenc2 \
+dconf-gsettings-backend libjson-glib-1.0-common libsoup-gnome2.4-1 \
+glib-networking xkb-data libfontenc1 libxaw7 libxcb-shape0 libxft2 \
+libxmu6 libxv1 libxxf86dga1 dconf-service libdconf1 libproxy1v5 \
+glib-networking-services glib-networking-common gsettings-desktop-schemas \
+libxpm4 dbus-user-session
 $ sudo -H pip3 install -U --user six numpy wheel mock
 $ sudo apt update;sudo apt upgrade
 
