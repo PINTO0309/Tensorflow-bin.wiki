@@ -5,6 +5,8 @@ http://logan.tw/posts/2018/02/18/build-qemu-user-static-from-source-code/
 https://debian.pkgs.org/10/debian-main-amd64/qemu-user-static_3.1+dfsg-8~deb10u1_amd64.deb.html
 https://ubuntu.pkgs.org/19.04/ubuntu-updates-universe-amd64/qemu-user-static_3.1+dfsg-2ubuntu3.1_amd64.deb.html
 
+https://github.com/tianon/docker-brew-ubuntu-core/tree/3c462555392cb188830b7c91e29311b5fad90cfe
+
 host
 ```bash
 $ sudo apt-get remove qemu qemu-user-static --purge
