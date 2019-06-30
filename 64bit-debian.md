@@ -19,6 +19,7 @@ $ wget https://github.com/PINTO0309/Tensorflow-bin/raw/master/packages/grpcio-1.
 $ wget https://github.com/PINTO0309/Tensorflow-bin/raw/master/packages/h5py-2.9.0-cp37-cp37m-linux_aarch64.whl
 $ wget https://github.com/PINTO0309/Tensorflow-bin/raw/master/packages/numpy-1.16.4-cp37-cp37m-linux_aarch64.whl
 $ wget https://github.com/PINTO0309/Tensorflow-bin/raw/master/packages/wrapt-1.11.2-cp37-cp37m-linux_aarch64.whl
+$ sudo pip3 install *.whl
 
 $ sudo apt-get install -y openmpi-bin libopenmpi-dev
 
