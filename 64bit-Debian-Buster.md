@@ -4,6 +4,8 @@ http://logan.tw/posts/2018/02/18/build-qemu-user-static-from-source-code/
 
 host
 ```bash
+$ sudo apt-get remove qemu qemu-user-static --purge
+
 $ wget https://download.qemu.org/qemu-4.0.0.tar.xz
 $ tar xvJf qemu-4.0.0.tar.xz
 $ cd qemu-4.0.0
