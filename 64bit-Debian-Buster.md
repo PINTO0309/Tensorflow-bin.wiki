@@ -11,10 +11,10 @@ $ tar xvJf qemu-4.0.0.tar.xz
 $ cd qemu-4.0.0
 
 ### system
-$ ./configure
-$ make -j8
-$ sudo make install
-$ make clean
+###$ ./configure
+###$ make -j8
+###$ sudo make install
+###$ make clean
 
 ### static
 $ ./configure \
