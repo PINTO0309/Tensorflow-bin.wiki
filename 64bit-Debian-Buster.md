@@ -23,6 +23,10 @@ $ ./configure \
     --disable-system \
     --enable-linux-user
 $ make -j8
+
+$ cd ../qemu-user-static/bin
+$ for i in *; do cp $i $i-static; done
+
 $ sudo make install
 ```
 chroot
