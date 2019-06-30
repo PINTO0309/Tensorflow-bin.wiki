@@ -9,7 +9,7 @@ $ sudo systemctl start dphys-swapfile
 $ sudo apt-get install -y \
 libhdf5-dev libc-ares-dev libeigen3-dev \
 libatlas3-base net-tools build-essential \
-zip unzip python3-pip
+zip unzip python3-pip curl wget git zip unzip
 $ sudo pip3 install pip --upgrade
 $ sudo pip3 install keras_applications==1.0.7 --no-deps
 $ sudo pip3 install keras_preprocessing==1.0.9 --no-deps
@@ -42,6 +42,12 @@ $ sudo apt-get install -y openmpi-bin libopenmpi-dev
 
 $ sudo -H pip3 install -U --user six wheel mock
 ###$ sudo apt update;sudo apt upgrade
+
+$ nano /etc/apt/sources.list
+deb http://deb.debian.org/debian buster main contrib non-free
+deb http://deb.debian.org/debian stretch main contrib non-free
+$ sudo apt-get update
+$ apt-get install openjdk-8-jdk
 
 $ cd ~
 $ git clone https://github.com/PINTO0309/Bazel_bin.git
