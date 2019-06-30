@@ -6,9 +6,9 @@ host
 ```bash
 $ sudo apt-get remove qemu qemu-user-static --purge
 
-$ wget https://download.qemu.org/qemu-3.0.1.tar.xz
-$ tar xvJf qemu-3.0.1.tar.xz
-$ cd qemu-3.0.1
+$ wget https://download.qemu.org/qemu-4.0.0.tar.xz
+$ tar xvJf qemu-4.0.0.tar.xz
+$ cd qemu-4.0.0
 
 ### static
 $ ./configure \
