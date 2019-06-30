@@ -14,6 +14,7 @@ $ cd qemu-4.0.0
 $ ./configure
 $ make -j8
 $ sudo make install
+$ make clean
 
 ### static
 $ ./configure \
