@@ -11,13 +11,6 @@ $ sudo make install
 ```
 
 ```bash
-$ sudo nano /etc/dphys-swapfile
-CONF_SWAPFILE=8192
-CONF_MAXSWAP=8192
-
-$ sudo systemctl stop dphys-swapfile
-$ sudo systemctl start dphys-swapfile
-
 $ sudo apt-get install -y \
 libhdf5-dev libc-ares-dev libeigen3-dev \
 libatlas3-base net-tools build-essential \
