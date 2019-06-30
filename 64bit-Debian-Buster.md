@@ -240,7 +240,7 @@ sudo bazel build \
 --copt=-fomit-frame-pointer \
 //tensorflow/tools/pip_package:build_pip_package
 ```
-
+**https://github.com/bazelbuild/bazel/issues/7135**
 ```
 ERROR: /bazel/src/BUILD:113:1: PythonZipper src/create_embedded_tools.zip failed (Exit 255): zipper failed: error executing command 
   (cd /tmp/bazel_0YMAMLuI/out/execroot/io_bazel && \
