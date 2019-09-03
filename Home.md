@@ -24,4 +24,9 @@ sudo nano /etc/apt/sources.list
 
 # Delete_the_following_line
 #deb http://raspbian.raspberrypi.org/raspbian/ buster main contrib non-free rpi
+
+cd /usr/bin
+sudo rm gcc g++
+sudo ln -s gcc-8 gcc
+sudo ln -s g++-8 g++
 ```
