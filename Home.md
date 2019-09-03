@@ -19,4 +19,9 @@ deb http://raspbian.raspberrypi.org/raspbian/ buster main contrib non-free rpi
 
 sudo apt-get update
 sudo apt-get install -y g++-8
+
+sudo nano /etc/apt/sources.list
+
+# Delete_the_following_line
+#deb http://raspbian.raspberrypi.org/raspbian/ buster main contrib non-free rpi
 ```
