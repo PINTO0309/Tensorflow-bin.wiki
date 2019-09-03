@@ -11,4 +11,12 @@ bazel build \
 ```
 
 **rc0 for stretch**  
-****
+```
+sudo nano /etc/apt/sources.list
+
+# Add_the_following_line
+deb http://raspbian.raspberrypi.org/raspbian/ buster main contrib non-free rpi
+
+sudo apt-get update
+sudo apt-get install g++-8
+```
