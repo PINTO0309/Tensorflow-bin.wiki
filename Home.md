@@ -46,7 +46,7 @@ $ cd build
 $ ../configure \
 --enable-bootstrap \
 --enable-languages=c,c++ \
---prefix=/home/username/gcc/7.3 \
+--prefix=/home/pi/gcc/7.4 \
 --enable-shared \
 --enable-threads=posix \
 --enable-checking=release \
