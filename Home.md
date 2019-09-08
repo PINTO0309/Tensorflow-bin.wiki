@@ -35,7 +35,7 @@ sudo ln -s g++-8 g++
 https://nextremer-nbo.blogspot.com/2018/09/fedora28gcc73.html?m=1
 ```bash
 $ cd ~
-$ sudo dnf install texinfo texi2html flex
+$ sudo apt-get install texinfo texi2html flex
 $ wget http://ftp.tsukuba.wide.ad.jp/software/gcc/releases/gcc-7.4.0/gcc-7.4.0.tar.gz
 $ tar xvf gcc-7.4.0.tar.gz
 $ cd gcc-7.4.0
