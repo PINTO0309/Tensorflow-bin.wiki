@@ -63,6 +63,6 @@ $ ../configure \
 --with-isl \
 --enable-libmpx \
 --enable-gnu-indirect-function
-$ make
+$ make -j4
 $ make install
 ```
