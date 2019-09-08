@@ -64,7 +64,8 @@ $ ../configure \
 --enable-initfini-array \
 --with-isl \
 --enable-libmpx \
---enable-gnu-indirect-function
+--enable-gnu-indirect-function \
+--build=arm-linux-gnueabihf
 $ make -j4
 $ make install
 
