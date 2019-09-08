@@ -39,4 +39,5 @@ $ cd /usr/bin
 $ sudo rm gcc g++
 $ sudo ln -s gcc-7 gcc
 $ sudo ln -s g++-7 g++
+$ g++ -v
 ```
