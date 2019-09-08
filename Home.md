@@ -44,7 +44,7 @@ $ ./contrib/download_prerequisites
 $ mkdir build
 $ cd build
 $ ../configure \
---enable-bootstrap \
+--disable-bootstrap \
 --enable-languages=c,c++ \
 --prefix=/home/pi/gcc/7.4 \
 --enable-shared \
