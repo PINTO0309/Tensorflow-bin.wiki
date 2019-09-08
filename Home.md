@@ -70,7 +70,7 @@ $ /home/pi/gcc/7.4/bin/gcc -dumpspecs > specs
 $ sudo nano specs
 
 *link_libgcc:
-%{!static:%{!static-libgcc:-rpath /home/username/gcc/7.3/lib64/}} %D
+%{!static:%{!static-libgcc:-rpath /home/pi/gcc/7.4/lib64/}} %D
 
 $ cp specs /home/pi/gcc/7.4/lib/gcc/x86_64-redhat-linux/7/
 ```
