@@ -39,4 +39,31 @@ $ sudo apt-get install texinfo texi2html flex
 $ wget http://ftp.tsukuba.wide.ad.jp/software/gcc/releases/gcc-7.4.0/gcc-7.4.0.tar.gz
 $ tar xvf gcc-7.4.0.tar.gz
 $ cd gcc-7.4.0
+
+$ ./contrib/download_prerequisites
+$ mkdir build
+$ cd build
+$ ../configure \
+--enable-bootstrap \
+--enable-languages=c,c++ \
+--prefix=/home/username/gcc/7.3 \
+--enable-shared \
+--enable-threads=posix \
+--enable-checking=release \
+--disable-multilib \
+--with-system-zlib \
+--enable-__cxa_atexit \
+--disable-libunwind-exceptions \
+--enable-gnu-unique-object \
+--enable-linker-build-id \
+--with-gcc-major-version-only \
+--with-linker-hash-style=gnu \
+--enable-plugin \
+--enable-initfini-array \
+--with-isl \
+--enable-libmpx \
+--enable-gnu-indirect-function \
+--build=x86_64-redhat-linux
+$make
+$make install
 ```
