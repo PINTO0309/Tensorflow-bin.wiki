@@ -31,7 +31,7 @@ sudo ln -s gcc-8 gcc
 sudo ln -s g++-8 g++
 ```
 
-**1.14.0 + xla**
+**1.14.0 + xla + gcc7.4**
 ```bash
 $ sudo apt-get update
 $ sudo apt-get install -y g++-7 zlib1g-dev #g++-7.4
