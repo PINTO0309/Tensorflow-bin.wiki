@@ -62,8 +62,7 @@ $ ../configure \
 --enable-initfini-array \
 --with-isl \
 --enable-libmpx \
---enable-gnu-indirect-function \
---build=x86_64-redhat-linux
-$make
-$make install
+--enable-gnu-indirect-function
+$ make
+$ make install
 ```
