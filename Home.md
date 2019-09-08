@@ -34,6 +34,7 @@ sudo ln -s g++-8 g++
 **1.14.0 + xla + gcc7.4**
 https://nextremer-nbo.blogspot.com/2018/09/fedora28gcc73.html?m=1
 ```bash
+$ cd ~
 $ wget http://ftp.tsukuba.wide.ad.jp/software/gcc/releases/gcc-7.4.0/gcc-7.4.0.tar.gz
 $ tar xvf gcc-7.4.0.tar.gz
 $ cd gcc-7.4.0
