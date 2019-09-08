@@ -34,6 +34,7 @@ sudo ln -s g++-8 g++
 **1.14.0 + xla + gcc7.4**  
 https://nextremer-nbo.blogspot.com/2018/09/fedora28gcc73.html?m=1  
 https://qiita.com/qiitamatumoto/items/c2de3f976b86f21ce2a6  
+https://qiita.com/liveralmask/items/6ed4a98ebb3bf6b7f707  
 ```bash
 $ cd ~
 $ sudo apt-get install texinfo texi2html flex
