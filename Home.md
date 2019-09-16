@@ -108,4 +108,12 @@ $ ../configure \
 --enable-libmpx \
 --enable-gnu-indirect-function
 $ make -j4
+
+$ /home/pi/gcc/5.5/bin/gcc -dumpspecs > specs
+$ sudo nano specs
+
+*link_libgcc:
+%{!static:%{!static-libgcc:-rpath /home/pi/gcc/5.5/lib64/}} %D
+
+$ cp specs /home/pi/gcc/5.5/lib/gcc/x86_64-redhat-linux/7/
 ```
