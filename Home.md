@@ -147,3 +147,4 @@ make[1]: Leaving directory '/home/pi/gcc-5.5.0/gcc-5.5.0/build'
 make: *** [Makefile:882: all] Error 2
 ```
 https://gcc.gnu.org/git/?p=gcc.git;a=commitdiff;h=ec1cc0263f156f70693a62cf17b254a0029f4852
+https://bugs.launchpad.net/ubuntu/+source/xen/+bug/1725390
