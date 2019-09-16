@@ -118,3 +118,31 @@ $ sudo nano specs
 
 $ cp specs /home/pi/gcc/5.5/lib/gcc/x86_64-redhat-linux/7/
 ```
+
+```
+In file included from ../../../libgcc/../gcc/tsystem.h:87:0,
+                 from ../../../libgcc/libgcc2.c:27:
+/usr/include/stdio.h:27:36: fatal error: bits/libc-header-start.h: No such file or directory
+compilation terminated.
+In file included from ../../../libgcc/../gcc/tsystem.h:87:0,
+                 from ../../../libgcc/libgcc2.c:27:
+/usr/include/stdio.h:27:36: fatal error: bits/libc-header-start.h: No such file or directory
+compilation terminated.
+make[2]: *** [Makefile:466: _muldi3.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [Makefile:466: _negdi2.o] Error 1
+In file included from ../../../libgcc/../gcc/tsystem.h:87:0,
+                 from ../../../libgcc/libgcc2.c:27:
+/usr/include/stdio.h:27:36: fatal error: bits/libc-header-start.h: No such file or directory
+compilation terminated.
+make[2]: *** [Makefile:466: _cmpdi2.o] Error 1
+In file included from ../../../libgcc/../gcc/tsystem.h:87:0,
+                 from ../../../libgcc/libgcc2.c:27:
+/usr/include/stdio.h:27:36: fatal error: bits/libc-header-start.h: No such file or directory
+compilation terminated.
+make[2]: *** [Makefile:466: _ucmpdi2.o] Error 1
+make[2]: Leaving directory '/home/pi/gcc-5.5.0/gcc-5.5.0/build/armv7l-unknown-linux-gnueabihf/libgcc'
+make[1]: *** [Makefile:12966: all-target-libgcc] Error 2
+make[1]: Leaving directory '/home/pi/gcc-5.5.0/gcc-5.5.0/build'
+make: *** [Makefile:882: all] Error 2
+```
