@@ -76,3 +76,11 @@ $ sudo nano specs
 
 $ cp specs /home/pi/gcc/7.4/lib/gcc/x86_64-redhat-linux/7/
 ```
+
+```bash
+$ cd ~
+$ sudo apt-get install texinfo texi2html flex
+$ wget https://ftp.gnu.org/gnu/gcc/gcc-5.5.0/gcc-5.5.0.tar.gz
+$ tar xvf /gcc-5.5.0.tar.gz
+$ cd gcc-5.5.0
+```
