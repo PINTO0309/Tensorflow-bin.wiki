@@ -108,6 +108,7 @@ $ ../configure \
 --enable-libmpx \
 --enable-gnu-indirect-function
 $ make -j4
+$ make install
 
 $ /home/pi/gcc/5.5/bin/gcc -dumpspecs > specs
 $ sudo nano specs
