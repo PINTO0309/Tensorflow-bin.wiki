@@ -17,8 +17,9 @@ sudo bazel --host_jvm_args=-Xmx512m build \
 --copt=-ftree-loop-vectorize \
 --copt=-fomit-frame-pointer \
 --copt=-DRASPBERRY_PI \
---cxxopt="-D_GLIBCXX_USE_CXX11_ABI=0" \
 --host_copt=-DRASPBERRY_PI \
+--linkopt=-Wl,-latomic \
+--host_linkopt=-Wl,-latomic \
 //tensorflow/tools/lib_package:libtensorflow
 ```
 
@@ -36,6 +37,7 @@ sudo bazel --host_jvm_args=-Xmx512m build \
 --config=noignite \
 --config=nokafka \
 --config=nonccl \
+--config=v2 \
 --local_resources=4096.0,3.0,1.0 \
 --copt=-mfpu=neon-vfpv4 \
 --copt=-ftree-vectorize \
@@ -43,8 +45,9 @@ sudo bazel --host_jvm_args=-Xmx512m build \
 --copt=-ftree-loop-vectorize \
 --copt=-fomit-frame-pointer \
 --copt=-DRASPBERRY_PI \
---cxxopt="-D_GLIBCXX_USE_CXX11_ABI=0" \
 --host_copt=-DRASPBERRY_PI \
+--linkopt=-Wl,-latomic \
+--host_linkopt=-Wl,-latomic \
 //tensorflow/tools/lib_package:libtensorflow
 ```
 
