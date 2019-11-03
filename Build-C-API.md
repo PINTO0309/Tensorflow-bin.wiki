@@ -23,6 +23,11 @@ sudo bazel --host_jvm_args=-Xmx512m build \
 //tensorflow/tools/lib_package:libtensorflow
 ```
 
+```
+ERROR: /home/pi/tensorflow/tensorflow/cc/BUILD:506:1: Executing genrule //tensorflow/cc:state_ops_genrule failed (Exit 127)
+bazel-out/host/bin/tensorflow/cc/ops/state_ops_gen_cc: symbol lookup error: /root/.cache/bazel/_bazel_root/c9b23b7b8edb3dba430c02139630698d/execroot/org_tensorflow/bazel-out/host/bin/tensorflow/cc/ops/../../../_solib_arm/_U_S_Stensorflow_Scc_Cops_Sstate_Uops_Ugen_Ucc___Utensorflow/libtensorflow_framework.so.2: undefined symbol: __atomic_fetch_add_8
+```
+
 **v1 - armhf**
 ```bash
 sudo bazel --host_jvm_args=-Xmx512m build \
