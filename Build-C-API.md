@@ -18,6 +18,7 @@ sudo bazel --host_jvm_args=-Xmx512m build \
 --copt=-fomit-frame-pointer \
 --copt=-DRASPBERRY_PI \
 --host_copt=-DRASPBERRY_PI \
+--cxxopt=--std=c++11 \
 --remote_http_cache=http://192.168.0.16:9090 \
 //tensorflow/tools/lib_package:libtensorflow
 ```
@@ -39,6 +40,7 @@ sudo bazel --host_jvm_args=-Xmx512m build \
 --copt=-fomit-frame-pointer \
 --copt=-DRASPBERRY_PI \
 --host_copt=-DRASPBERRY_PI \
+--cxxopt=--std=c++11 \
 --remote_http_cache=http://192.168.0.16:9090 \
 //tensorflow/tools/lib_package:libtensorflow
 ```
